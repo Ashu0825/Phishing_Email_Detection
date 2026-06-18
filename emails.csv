@@ -1,0 +1,9 @@
+email,label
+"Congratulations! You won a prize. Click here.",phishing
+"Your bank account is suspended. Verify now.",phishing
+"Meeting scheduled tomorrow at 10 AM.",safe
+"Project report attached for review.",safe
+"Urgent! Login to update account.",phishing
+"Happy Birthday. Have a nice day.",safe
+"Verify your password immediately.",phishing
+"Team meeting has been postponed.",safe
